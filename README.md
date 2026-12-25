@@ -25,11 +25,6 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,git,github" />
 </p>
 
-### 🔧 Learning / Coming Soon
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,python,fastapi" />
-</p>
-
 ### 🧠 Future Focus
 - Fullstack development
 - Web architecture
@@ -41,7 +36,7 @@
 ## 📈 Currently Working On
 
 - 🧱 Building a **professional portfolio**
-- 🛒 Developing small to medium-sized projects (to strengthen JavaScript and logic)
+- 🛒 Developing small to medium-sized projects
 - 🧠 Improving my deep understanding of JavaScript
 
 ---
